@@ -1,7 +1,7 @@
 # Hi.. 👋 I'm Rais
 
-- Saya seorang **junior Front-End Web Developer**
-- Saya menikmati JavaScript dan menjadikannya bahasa utama dalam membuat proyek.
+- Saya seorang **Fullstack Web Developer**
+- Saya menikmati JavaScript, PHP dan menjadikannya bahasa utama dalam membuat proyek.
 - 🌱 Saat ini saya sedang fokus belajar tentang teknologi **Web Development**
 
 <p align="left">
