@@ -1,8 +1,8 @@
 # Hi.. 👋 I'm Rais
 
 - Saya seorang **Fullstack Web Developer**
-- Saya menikmati JavaScript, PHP dan menjadikannya bahasa utama dalam membuat proyek.
-- 🌱 Saat ini saya sedang fokus belajar tentang teknologi **Web Development**
+- Saya menikmati JavaScript, PHP, NodeJS dan menjadikannya bahasa utama dalam membuat proyek.
+- 🌱 Saat ini saya sedang fokus tentang teknologi **Automation Workflow**
 
 <p align="left">
 <a href="https://github.com/raissaputra">
