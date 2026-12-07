@@ -1,7 +1,7 @@
 # Hi.. 👋 I'm Rais
 
-- Saya seorang **Fullstack Web Developer**
-- Saya menikmati JavaScript, PHP, NodeJS dan menjadikannya bahasa utama dalam membuat proyek.
+- Saya seorang **Fullstack Developer**
+- Saya menikmati JavaScript, PHP, NodeJS,Flutter dan menjadikannya bahasa utama dalam membuat proyek.
 - 🌱 Saat ini saya sedang fokus tentang teknologi **Automation Workflow**
 
 <p align="left">
